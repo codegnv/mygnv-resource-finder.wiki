@@ -20,8 +20,14 @@ In 2021, The Code for Gainesville Brigade has picked up the project to launch th
 * github
 * heroku
 * mongoDB
-* 
-
+* Express
+* NestJS
+* React
+* Sass
+* Node.js
+* Bootstrap
+* React Bootstrap
+* React Select
 
 # Contact Info
 For any questions, please contact Jacqueline Stetson at the City of Gainesville. stetsonjn@cityofgainesville.org
